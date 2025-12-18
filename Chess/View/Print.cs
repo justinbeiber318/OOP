@@ -37,7 +37,7 @@
             Paint.DefaultBackground();
             Paint.WhiteText();
 
-            string header = "CONSOLE CHESS BY PLAMEN PETROV";
+            string header = "CONSOLE CHESS BY NHOM 1";
             SetCursorMinMin((76 - header.Length) / 2, -3);
             Console.Write(header);
         }

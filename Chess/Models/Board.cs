@@ -94,7 +94,6 @@
 
             this.printer.EmptyMessageScreen(movingPlayer);
         }
-
         public void Initialize()
         {
             var toggle = Color.Light;
